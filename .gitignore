@@ -1,0 +1,7 @@
+/.deps/
+/install.log
+/build.py
+/silver.csv
+/cases.json
+/extract.py
+/.ipynb_checkpoints/
